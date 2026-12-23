@@ -1,0 +1,17 @@
+{
+  "cash": "1500",
+  "prices": {
+    "META": { "price": "600", "updated_at": "2026-12-22T21:00:00Z" },
+    "AAPL": { "price": "250", "updated_at": "2026-12-22T21:00:00Z" },
+    "MSFT": { "price": "450", "updated_at": "2026-12-22T21:00:00Z" }
+  },
+  "holdings": {
+    "META": "10",
+    "AAPL": "30"
+  },
+  "allocation": {
+    "META": "0.3",
+    "AAPL": "0.5",
+    "MSFT": "0.2"
+  }
+}
